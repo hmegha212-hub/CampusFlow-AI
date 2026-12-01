@@ -1,0 +1,7 @@
+EXAMINATION TIMETABLE
+
+10 December 2026 – Data Structures
+12 December 2026 – Database Management Systems
+14 December 2026 – Computer Networks
+16 December 2026 – Operating Systems
+18 December 2026 – Software Engineering
